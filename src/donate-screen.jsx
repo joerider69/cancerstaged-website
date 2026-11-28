@@ -51,6 +51,7 @@ function DonateScreen({ go }) {
           <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'flex', flexDirection: 'column', gap: 12 }}>
             {trust.map(([i, t]) => <li key={t} style={{ display: 'flex', gap: 12, alignItems: 'center', fontSize: 15 }}><Icon name={i} size={18} />{t}</li>)}
           </ul>
+          <FRBadge width={150} />
           <div className="cs-hide-sm" style={{ aspectRatio: '4/3', background: 'url(' + D.img('donate-heart') + ') 45% 40%/cover', marginTop: 8 }}></div>
         </div>
         <div style={{ gridColumn: '7 / span 6', display: 'flex', flexDirection: 'column', gap: 32 }}>

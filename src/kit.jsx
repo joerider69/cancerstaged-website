@@ -50,4 +50,17 @@ function TrusteeList({ people }) {
   const [open, setOpen] = React.useState(null);
   return <>{people.map((p) => p.static ? <Person key={p.name} variant="trustee" name={p.name} role={p.role} /> : <Person key={p.name} variant="trustee" name={p.name} role={p.role} onClick={() => setOpen(p)} />)}<BioDialog person={open} onClose={() => setOpen(null)} /></>;
 }
-Object.assign(window, { Section, Body, Rule, BioDialog, TrusteeList });
+// Fundraising Regulator digital badge, from the FR registered users' area. Keep href, src and the referrer policy
+// exactly as issued: FR validates the badge against our domain. Set src to '' to hide every badge.
+const FR_BADGE = { href: 'https://www.fundraisingregulator.org.uk/validate?registrant=THE+CANCER+STAGED+FOUNDATION', src: 'https://www.fundraisingregulator.org.uk/fr-badge/f2e56409-eed4-42ba-87b6-734f1ac021c6/en/colour', alt: 'Fundraising Regulator badge with validation link' };
+function FRBadge({ width = 150, onDark = false, style }) {
+  if (!FR_BADGE.src) return null;
+  return (
+    <span style={{ display: 'inline-flex', alignSelf: 'flex-start', lineHeight: 0, background: '#FFFFFF', padding: onDark ? '8px 12px' : '6px 10px', borderRadius: 'var(--radius-control)', ...style }}>
+      <a href={FR_BADGE.href} className="fr-digital-badge" referrerPolicy="strict-origin-when-cross-origin" style={{ height: 'auto', width: width + 'px', textDecoration: 'none', display: 'inline-block' }}>
+        <img src={FR_BADGE.src} width="100%" alt={FR_BADGE.alt} loading="lazy" style={{ display: 'block' }} />
+      </a>
+    </span>
+  );
+}
+Object.assign(window, { Section, Body, Rule, BioDialog, TrusteeList, FRBadge });

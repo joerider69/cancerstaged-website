@@ -66,6 +66,7 @@ function AboutScreen({ go }) {
           <div style={{ gridColumn: '6 / span 7' }}>
             <TrusteeList people={[...D.trustees, ...D.advisors]} />
             <Body size="body-s" style={{ marginTop: 24, color: 'var(--text-secondary)' }}>The Cancer Staged Foundation is a registered UK charity, No. 1209616, moving to an independent trustee majority, with Gift Aid registration underway.</Body>
+            <FRBadge width={150} style={{ marginTop: 20 }} />
           </div>
         </div>
       </Section>
@@ -129,6 +130,7 @@ function TransparencyScreen({ go }) {
           <div style={{ gridColumn: '6 / span 7' }}>
             <TrusteeList people={[{ name: 'UK Registered Charity', role: '1209616', static: true }, ...D.trustees, ...D.advisors, { name: 'Gift Aid', role: 'Registration underway', static: true }]} />
             <Body size="body-s" style={{ marginTop: 20, color: 'var(--text-secondary)' }}>Select a name to read their biography.</Body>
+            <FRBadge width={150} style={{ marginTop: 24 }} />
           </div>
         </div>
       </Section>
@@ -207,7 +209,7 @@ function ContactScreen({ go }) {
               <div><Button variant="secondary" onClick={() => go('Home')}>Back to home</Button></div>
             </div>
           ) : <>
-            <Select label="I'm getting in touch about" placeholder="Choose a subject" options={['Events & tickets', 'Artists & performing', 'Venues', 'Charity partnerships', 'Brand partnerships & sponsorship', 'Founding Circle & giving', 'Donations & legacy gifts', 'Press', 'Something else']} value={f.subject} onChange={(e) => setF({ ...f, subject: e.target.value })} error={err.subject} />
+            <Select label="I'm getting in touch about" placeholder="Choose a subject" options={['Events & tickets', 'Artists & performing', 'Venues', 'Charity partnerships', 'Volunteering', 'Brand partnerships & sponsorship', 'Founding Circle & giving', 'Donations & legacy gifts', 'Press', 'Something else']} value={f.subject} onChange={(e) => setF({ ...f, subject: e.target.value })} error={err.subject} />
             <TextInput label="Full name" autoComplete="name" value={f.name} onChange={(e) => setF({ ...f, name: e.target.value })} error={err.name} />
             <TextInput label="Email address" type="email" autoComplete="email" value={f.email} onChange={(e) => setF({ ...f, email: e.target.value })} error={err.email} />
             <label style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
@@ -286,6 +288,7 @@ function FoundingCircleScreen({ go }) {
           <TextLink onClick={() => go('Support Us')}>See all ways to support</TextLink>
         </div>
         <Body size="caption" style={{ color: 'var(--text-secondary)', maxWidth: '90ch' }}>This is general awareness only and does not constitute tax, legal, financial or estate-planning advice. The Cancer Staged Foundation, registered charity No. 1209616. Content subject to change.</Body>
+        <FRBadge width={150} style={{ marginTop: 16 }} />
       </Section>
     </div>
   );
