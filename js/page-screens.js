@@ -199,7 +199,12 @@ function AboutScreen({
       marginTop: 24,
       color: 'var(--text-secondary)'
     }
-  }, "The Cancer Staged Foundation is a registered UK charity, No. 1209616, moving to an independent trustee majority, with Gift Aid registration underway.")))), React.createElement(CTABand, {
+  }, "The Cancer Staged Foundation is a registered UK charity, No. 1209616, moving to an independent trustee majority, with Gift Aid registration underway."), React.createElement(FRBadge, {
+    width: 150,
+    style: {
+      marginTop: 20
+    }
+  })))), React.createElement(CTABand, {
     basePath: "",
     title: "Be part of the story.",
     primary: "Register for an Event",
@@ -394,7 +399,12 @@ function TransparencyScreen({
       marginTop: 20,
       color: 'var(--text-secondary)'
     }
-  }, "Select a name to read their biography.")))));
+  }, "Select a name to read their biography."), React.createElement(FRBadge, {
+    width: 150,
+    style: {
+      marginTop: 24
+    }
+  })))));
 }
 function PartnersScreen({
   go
@@ -688,7 +698,7 @@ function ContactScreen({
   }, "Back to home"))) : React.createElement(React.Fragment, null, React.createElement(Select, {
     label: "I'm getting in touch about",
     placeholder: "Choose a subject",
-    options: ['Events & tickets', 'Artists & performing', 'Venues', 'Charity partnerships', 'Brand partnerships & sponsorship', 'Founding Circle & giving', 'Donations & legacy gifts', 'Press', 'Something else'],
+    options: ['Events & tickets', 'Artists & performing', 'Venues', 'Charity partnerships', 'Volunteering', 'Brand partnerships & sponsorship', 'Founding Circle & giving', 'Donations & legacy gifts', 'Press', 'Something else'],
     value: f.subject,
     onChange: e => setF({
       ...f,
@@ -929,7 +939,12 @@ function FoundingCircleScreen({
       color: 'var(--text-secondary)',
       maxWidth: '90ch'
     }
-  }, "This is general awareness only and does not constitute tax, legal, financial or estate-planning advice. The Cancer Staged Foundation, registered charity No. 1209616. Content subject to change.")));
+  }, "This is general awareness only and does not constitute tax, legal, financial or estate-planning advice. The Cancer Staged Foundation, registered charity No. 1209616. Content subject to change."), React.createElement(FRBadge, {
+    width: 150,
+    style: {
+      marginTop: 16
+    }
+  })));
 }
 function SupportUsScreen({
   go

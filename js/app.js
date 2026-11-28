@@ -32,8 +32,8 @@ const SEO_DESC = {
   Home: 'Cancer Staged is a UK charity staging live music to fund UK cancer charities. Loud for a reason.',
   About: 'How two second chances became Cancer Staged, and the people and trustees behind it.',
   'What We Do': 'We raise funds through live music and distribute them across the sector, so UK cancer charities can gain.',
-  Events: 'Launch night at Union Chapel, London, then the 2027 UK Showcase Tour. Every show supports UK cancer charities.',
-  Event: 'Cancer Staged launch night at Union Chapel, Islington, London.',
+  Events: 'Launch night at Union Chapel, London, in February 2027, then the UK Showcase Tour. Every show supports UK cancer charities.',
+  Event: 'Cancer Staged launch night at Union Chapel, Islington, London, February 2027.',
   Stories: 'Stories from the people, venues and nights behind Cancer Staged.',
   'Support Us': 'Donate, come to a show, give in memory, leave a legacy or partner with Cancer Staged as a business or brand.',
   Donate: 'Give to Cancer Staged and help live music fund UK cancer charities.',
@@ -183,7 +183,16 @@ function App() {
       gap: 16,
       justifyContent: 'space-between'
     }
-  }, React.createElement("span", null, "\xA9 2026 The Cancer Staged Foundation \xB7 Registered charity No. 1209616"), React.createElement("span", {
+  }, React.createElement("span", {
+    style: {
+      display: 'flex',
+      alignItems: 'center',
+      flexWrap: 'wrap',
+      gap: 16
+    }
+  }, React.createElement(FRBadge, {
+    width: 130
+  }), React.createElement("span", null, "\xA9 2026 The Cancer Staged Foundation \xB7 Registered charity No. 1209616")), React.createElement("span", {
     style: {
       display: 'flex',
       gap: 16

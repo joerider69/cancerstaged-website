@@ -221,10 +221,52 @@ function TrusteeList({
     onClose: () => setOpen(null)
   }));
 }
+const FR_BADGE = {
+  href: 'https://www.fundraisingregulator.org.uk/validate?registrant=THE+CANCER+STAGED+FOUNDATION',
+  src: 'https://www.fundraisingregulator.org.uk/fr-badge/f2e56409-eed4-42ba-87b6-734f1ac021c6/en/colour',
+  alt: 'Fundraising Regulator badge with validation link'
+};
+function FRBadge({
+  width = 150,
+  onDark = false,
+  style
+}) {
+  if (!FR_BADGE.src) return null;
+  return React.createElement("span", {
+    style: {
+      display: 'inline-flex',
+      alignSelf: 'flex-start',
+      lineHeight: 0,
+      background: '#FFFFFF',
+      padding: onDark ? '8px 12px' : '6px 10px',
+      borderRadius: 'var(--radius-control)',
+      ...style
+    }
+  }, React.createElement("a", {
+    href: FR_BADGE.href,
+    className: "fr-digital-badge",
+    referrerPolicy: "strict-origin-when-cross-origin",
+    style: {
+      height: 'auto',
+      width: width + 'px',
+      textDecoration: 'none',
+      display: 'inline-block'
+    }
+  }, React.createElement("img", {
+    src: FR_BADGE.src,
+    width: "100%",
+    alt: FR_BADGE.alt,
+    loading: "lazy",
+    style: {
+      display: 'block'
+    }
+  })));
+}
 Object.assign(window, {
   Section,
   Body,
   Rule,
   BioDialog,
-  TrusteeList
+  TrusteeList,
+  FRBadge
 });

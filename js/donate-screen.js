@@ -166,7 +166,9 @@ function DonateScreen({
   }, React.createElement(Icon, {
     name: i,
     size: 18
-  }), t))), React.createElement("div", {
+  }), t))), React.createElement(FRBadge, {
+    width: 150
+  }), React.createElement("div", {
     className: "cs-hide-sm",
     style: {
       aspectRatio: '4/3',

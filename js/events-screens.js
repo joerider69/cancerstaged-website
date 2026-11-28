@@ -1,4 +1,3 @@
-function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
 const EvDS = window.CancerStagedDesignSystem_cc2fc3;
 function EventsScreen({
   go
@@ -52,7 +51,7 @@ function EventsScreen({
     }
   }, React.createElement(SectionHeading, {
     eyebrow: "Season 01 programme",
-    title: "Dec 2026 - May 2027.",
+    title: "Feb - May 2027.",
     size: "h1",
     tone: "dark"
   })), React.createElement("div", {
@@ -73,9 +72,10 @@ function EventsScreen({
     charity: L.charity,
     status: "On sale",
     onClick: () => go('Event')
-  }), D.route.map(r => React.createElement(ProgrammeRow, _extends({
-    key: r.city
-  }, r)))) : React.createElement("div", {
+  }), D.route.map(r => React.createElement(ProgrammeRow, {
+    key: r.city,
+    ...r
+  }))) : React.createElement("div", {
     style: {
       padding: '56px 0',
       borderTop: '1px solid var(--border-inverse-subtle)',
@@ -222,7 +222,7 @@ function EventDetailScreen({
     accent: true
   }, "Launch night"), React.createElement(Body, {
     size: "body-l"
-  }, "On Tuesday 1 December 2026, Cancer Staged stages its first show at Union Chapel in Islington, London - a landmark venue for live music."), React.createElement(Body, null, "It's the first date in a route that continues with our 2027 UK Showcase Tour across Bristol, Brighton, Cardiff, Nottingham, Sheffield, Leeds, Manchester and Liverpool. Every ticket contributes to a local cancer charity partner and to our national grants pool."), React.createElement("div", {
+  }, "In February 2027, Cancer Staged stages its first show at Union Chapel in Islington, London - a landmark venue for live music."), React.createElement(Body, null, "It's the first date in a route that continues with our 2027 UK Showcase Tour across Bristol, Brighton, Cardiff, Nottingham, Sheffield, Leeds, Manchester and Liverpool. Every ticket contributes to a local cancer charity partner and to our national grants pool."), React.createElement("div", {
     style: {
       borderTop: 'var(--border-rule) solid var(--cs-ink)',
       paddingTop: 24,
@@ -308,11 +308,11 @@ function EventDetailScreen({
     style: {
       marginBottom: 40
     }
-  }), D.route.map(r => React.createElement(ProgrammeRow, _extends({
-    key: r.city
-  }, r, {
+  }), D.route.map(r => React.createElement(ProgrammeRow, {
+    key: r.city,
+    ...r,
     onClick: () => go('Events')
-  })))), React.createElement(Section, {
+  }))), React.createElement(Section, {
     bg: "bone"
   }, React.createElement("div", {
     className: "cs-grid cs-collapse-md",
