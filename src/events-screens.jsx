@@ -9,7 +9,7 @@ function EventsScreen({ go }) {
     <div>
       <Hero image={D.img(D.pages.events.image)} height="tall" eyebrow={D.pages.events.eyebrow} title={D.pages.events.title} accent={D.pages.events.accent} lead={D.pages.events.lead} />
       <Section bg="bone">
-        <FeaturedEvent image={D.img(L.img)} eyebrow="Launch night · On sale" day={L.day} month={L.month} year={L.year} weekday={L.weekday} title={L.title} venue={L.venue} location={L.location} charity={L.charity}
+        <FeaturedEvent image={D.img(L.img)} eyebrow="Launch night · On sale" {...launchDate(L)} title={L.title} venue={L.venue} location={L.location} charity={L.charity}
           description="The first night of Season 01, at one of the UK's most iconic live music venues." onCta={() => go('Event')} onSecondary={() => go('Event')} />
       </Section>
       <Section bg="ink">
@@ -69,7 +69,7 @@ function EventDetailScreen({ go }) {
             </div>
           </div>
           <aside style={{ gridColumn: '9 / span 4', position: 'sticky', top: 'calc(var(--header-h-scrolled) + 24px)', alignSelf: 'start', display: 'flex', flexDirection: 'column', gap: 24, paddingTop: 24, borderTop: 'var(--border-rule) solid var(--cs-orange)' }}>
-            <DateBlock day={L.day} month={L.month} year={L.year} weekday={L.weekday} size="lg" />
+            <DateBlock {...launchDate(L)} size="lg" />
             <EventMeta items={[L.venue, L.location]} />
             <Button variant="brand" size="lg" fullWidth arrow href={L.ticketUrl || D.settings.ticketsUrl || undefined} target="_blank" rel="noopener noreferrer">Get Tickets</Button>
             <Button variant="secondary" fullWidth>Add to calendar</Button>

@@ -63,4 +63,11 @@ function FRBadge({ width = 150, onDark = false, style }) {
     </span>
   );
 }
-Object.assign(window, { Section, Body, Rule, BioDialog, TrusteeList, FRBadge });
+// Launch date props for DateBlock / FeaturedEvent. While the date is TBC (day is not a number, e.g. "Feb"),
+// the year and "Date TBC" sit on one line; once a real date is set, the usual two-line layout returns.
+function launchDate(L) {
+  const tbc = !/^\d{1,2}$/.test(String(L.day || '').trim());
+  return tbc ? { day: L.day, month: [L.month, L.year, L.weekday].filter(Boolean).join(' '), year: '', weekday: '' }
+             : { day: L.day, month: L.month, year: L.year, weekday: L.weekday };
+}
+Object.assign(window, { Section, Body, Rule, BioDialog, TrusteeList, FRBadge, launchDate });

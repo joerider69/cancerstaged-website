@@ -53,7 +53,7 @@ function HomeScreen({ go }) {
 
       {/* 6 FEATURED EVENT */}
       <Section bg="white">
-        <FeaturedEvent image={D.img(L.img)} eyebrow="Next up · Launch night" day={L.day} month={L.month} year={L.year} weekday={L.weekday} title={L.title} venue={L.venue} location={L.location}
+        <FeaturedEvent image={D.img(L.img)} eyebrow="Next up · Launch night" {...launchDate(L)} title={L.title} venue={L.venue} location={L.location}
           description="Our launch night at one of the UK's most iconic live music venues - the first date on a route that continues with our 2027 UK Showcase Tour." charity={L.charity}
           onCta={() => go('Event')} onSecondary={() => go('Event')} />
       </Section>
