@@ -25,10 +25,10 @@ collections:
             name: "launch"
             widget: object
             fields:
-              - {label: "Day (e.g. 01)", name: "day", widget: string}
-              - {label: "Month (e.g. Dec)", name: "month", widget: string}
-              - {label: "Year", name: "year", widget: string}
-              - {label: "Weekday (e.g. Tue)", name: "weekday", widget: string}
+              - {label: "Day (e.g. 01, or Feb while the date is TBC)", name: "day", widget: string}
+              - {label: "Month (e.g. Dec, or 2027 while the date is TBC)", name: "month", widget: string}
+              - {label: "Year (leave blank while the date is TBC)", name: "year", widget: string, required: false}
+              - {label: "Weekday (e.g. Tue, or Date TBC)", name: "weekday", widget: string}
               - {label: "Title", name: "title", widget: string}
               - {label: "Venue", name: "venue", widget: string}
               - {label: "Location", name: "location", widget: string}
