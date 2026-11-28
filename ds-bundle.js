@@ -2376,7 +2376,7 @@ function SiteFooter({
       letterSpacing: '.02em',
       color: 'var(--text-inverse-secondary)'
     }
-  }, "\xA9 2026 The Cancer Staged Foundation \xB7 Registered charity in England & Wales No. 1209616"), /*#__PURE__*/React.createElement("div", {
+  }, "\xA9 2026 The Cancer Staged Foundation \xB7 Registered charity in England & Wales No. 1209616"), window.FRBadge && React.createElement(window.FRBadge, { width: 130, onDark: true }), /*#__PURE__*/React.createElement("div", {
     style: {
       display: 'flex',
       gap: 20,
