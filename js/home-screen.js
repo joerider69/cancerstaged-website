@@ -1,4 +1,3 @@
-function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
 const HomeDS = window.CancerStagedDesignSystem_cc2fc3;
 function HomeScreen({
   go
@@ -164,10 +163,7 @@ function HomeScreen({
   }, React.createElement(FeaturedEvent, {
     image: D.img(L.img),
     eyebrow: "Next up \xB7 Launch night",
-    day: L.day,
-    month: L.month,
-    year: L.year,
-    weekday: L.weekday,
+    ...launchDate(L),
     title: L.title,
     venue: L.venue,
     location: L.location,
@@ -365,33 +361,34 @@ function HomeScreen({
     style: {
       gridColumn: '1 / span 7'
     }
-  }, React.createElement(StoryCard, _extends({
-    variant: "lead"
-  }, lead, {
+  }, React.createElement(StoryCard, {
+    variant: "lead",
+    ...lead,
     image: D.img(lead.img),
     onClick: () => openStory(lead, go)
-  }))), React.createElement("div", {
+  })), React.createElement("div", {
     style: {
       gridColumn: '9 / span 4',
       display: 'flex',
       flexDirection: 'column',
       gap: 32
     }
-  }, React.createElement(StoryCard, _extends({}, s2, {
+  }, React.createElement(StoryCard, {
+    ...s2,
     excerpt: null,
     image: D.img(s2.img),
     onClick: () => openStory(s2, go)
-  })), s3 && React.createElement(StoryCard, _extends({
-    variant: "compact"
-  }, s3, {
+  }), s3 && React.createElement(StoryCard, {
+    variant: "compact",
+    ...s3,
     image: D.img(s3.img),
     onClick: () => openStory(s3, go)
-  })), s4 && React.createElement(StoryCard, _extends({
-    variant: "compact"
-  }, s4, {
+  }), s4 && React.createElement(StoryCard, {
+    variant: "compact",
+    ...s4,
     image: D.img(s4.img),
     onClick: () => openStory(s4, go)
-  }))))), React.createElement(CTABand, {
+  })))), React.createElement(CTABand, {
     basePath: "",
     title: D.pages.home.ctaTitle,
     onPrimary: () => go('Events'),

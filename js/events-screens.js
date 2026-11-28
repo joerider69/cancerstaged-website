@@ -26,10 +26,7 @@ function EventsScreen({
   }, React.createElement(FeaturedEvent, {
     image: D.img(L.img),
     eyebrow: "Launch night \xB7 On sale",
-    day: L.day,
-    month: L.month,
-    year: L.year,
-    weekday: L.weekday,
+    ...launchDate(L),
     title: L.title,
     venue: L.venue,
     location: L.location,
@@ -254,10 +251,7 @@ function EventDetailScreen({
       borderTop: 'var(--border-rule) solid var(--cs-orange)'
     }
   }, React.createElement(DateBlock, {
-    day: L.day,
-    month: L.month,
-    year: L.year,
-    weekday: L.weekday,
+    ...launchDate(L),
     size: "lg"
   }), React.createElement(EventMeta, {
     items: [L.venue, L.location]

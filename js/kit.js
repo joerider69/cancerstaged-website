@@ -262,11 +262,26 @@ function FRBadge({
     }
   })));
 }
+function launchDate(L) {
+  const tbc = !/^\d{1,2}$/.test(String(L.day || '').trim());
+  return tbc ? {
+    day: L.day,
+    month: [L.month, L.year, L.weekday].filter(Boolean).join(' '),
+    year: '',
+    weekday: ''
+  } : {
+    day: L.day,
+    month: L.month,
+    year: L.year,
+    weekday: L.weekday
+  };
+}
 Object.assign(window, {
   Section,
   Body,
   Rule,
   BioDialog,
   TrusteeList,
-  FRBadge
+  FRBadge,
+  launchDate
 });
