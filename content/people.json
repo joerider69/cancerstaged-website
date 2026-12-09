@@ -51,12 +51,5 @@
       "bio": "Jonathan is a consultant medical oncologist at The Christie NHS Foundation Trust in Manchester, one of Europe’s largest specialist cancer centres, bringing frontline clinical experience to the board."
     }
   ],
-  "advisors": [
-    {
-      "name": "Professor Samra Turajlic",
-      "role": "Chief Medical Advisor",
-      "image": "portrait-samra.jpg",
-      "bio": "Samra is the Director of the Cancer Research UK Manchester Institute, a Consultant Medical Oncologist at The Christie and leads the Cancer Dynamics research group. She is a Trustee of the Kidney Cancer Support Network and Melanoma Focus, and a Senior Editor at Macmillan Cancer Support."
-    }
-  ]
+  "advisors": []
 }
