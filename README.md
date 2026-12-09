@@ -73,7 +73,7 @@ Opening `index.html` directly from your computer won't load the content, because
 - [ ] Gilroy webfont licence covers web use. Optionally convert the `.otf` files to `.woff2` for speed.
 - [ ] Social profile URLs added under *Footer & settings* (the icons stay inactive until then)
 - [ ] Newsletter sign-up connected to a mailing service
-- [ ] Trustee and advisor bios checked (Samra Turajlic and Jonathan Lim bios should be verified against their official pages); add Alexis and Bernice bios and portraits
+- [ ] Trustee and advisor bios checked (Jonathan Lim's bio should be verified against his official page); add Alexis and Bernice bios and portraits
 - [ ] Change the JustGiving account password if it has been shared by email or chat
 
 ## Changing the templates
